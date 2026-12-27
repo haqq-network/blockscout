@@ -29,7 +29,7 @@ BlockScout supports a number of projects. Hosted instances include POA Network, 
 
 ## Getting Started
 
-See the [project documentation](https://docs.blockscout.com/) for instructions:
+See the [project documentation](https://docs.blockscout.com/) for setup instructions:
 
 - [Requirements](https://docs.blockscout.com/for-developers/information-and-settings/requirements)
 - [Ansible deployment](https://docs.blockscout.com/for-developers/ansible-deployment)
